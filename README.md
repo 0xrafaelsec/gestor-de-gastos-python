@@ -1,89 +1,93 @@
-💰 Gestor de Gastos em Python
+# 💰 Gestor de Gastos em Python
 
 Olá! Seja bem-vindo ao meu projeto!
 
-O Gestor de Gastos é um projeto pessoal que desenvolvi com o objetivo de colocar em prática meus conhecimentos em Python e, ao mesmo tempo, criar uma ferramenta simples para ajudar no controle de despesas do dia a dia.
+O Gestor de Gastos é um projeto pessoal que comecei a desenvolver enquanto estudo Python. A ideia é colocar em prática o que venho aprendendo e, ao mesmo tempo, criar uma ferramenta simples para ajudar no controle de despesas do dia a dia.
 
-A ideia é desenvolver um sistema que permita registrar produtos, acompanhar os gastos e consultar um extrato diretamente pelo terminal.
+O programa funciona pelo terminal e permite cadastrar produtos, acompanhar os valores gastos e consultar um extrato com os registros.
 
-Este projeto também faz parte da minha jornada de aprendizado em programação. Por isso, ele está em constante evolução: cada melhoria representa uma oportunidade de aprender algo novo, resolver problemas e escrever um código melhor.
+Esse projeto faz parte da minha evolução na programação. Estou desenvolvendo cada funcionalidade aos poucos, aprendendo com os erros e buscando melhorar o código a cada nova implementação.
 
-✨ Funcionalidades
+## ✨ Funcionalidades
 
-- Cadastro de despesas: permite registrar produtos informando descrição, valor unitário e quantidade.
-- Validação de dados: verifica as informações digitadas e trata erros, como inserir letras no lugar de números.
-- Consulta de despesas: apresenta os produtos cadastrados e seus respectivos valores.
-- Remoção de itens: permite remover produtos ou ajustar suas quantidades.
-- Cálculo de subtotais: calcula automaticamente o valor de cada produto com base na quantidade e no preço unitário.
-- Cálculo do total: soma os subtotais e apresenta o valor total das despesas.
-- Persistência de dados: utiliza um arquivo de texto ("gastos.txt") para armazenar os registros e recuperá-los quando o programa é iniciado.
-- Menu interativo: permite navegar pelas funcionalidades e encerrar o programa com confirmação.
+- **Cadastro de produtos:** registra a descrição, o preço unitário e a quantidade.
+- **Validação de dados:** verifica as informações digitadas e trata entradas incorretas.
+- **Cancelamento de cadastro:** permite interromper um cadastro antes de concluí-lo.
+- **Consulta de despesas:** exibe os produtos cadastrados e seus respectivos valores.
+- **Identificação de produtos repetidos:** quando um produto possui o mesmo nome e preço de outro já registrado, as quantidades são somadas.
+- **Remoção de itens:** permite remover um produto completamente ou diminuir sua quantidade.
+- **Cálculo de subtotais:** calcula o valor de cada produto considerando a quantidade e o preço unitário.
+- **Cálculo do total:** soma os subtotais e apresenta o total das despesas.
+- **Armazenamento de dados:** utiliza um arquivo de texto para salvar e recuperar os registros.
+- **Menu interativo:** permite acessar as funcionalidades e encerrar o programa com confirmação.
 
-🛠️ Tecnologias e conceitos utilizados
+## 🛠️ Tecnologias e conceitos utilizados
 
-Python 3
+**Python 3**
 
-Durante o desenvolvimento, estou praticando os seguintes conceitos:
+Durante o desenvolvimento, estou colocando em prática conceitos como:
 
-- Estruturas condicionais: "if", "elif" e "else".
-- Laços de repetição: "while" e "for".
+- Estruturas condicionais (`if`, `elif` e `else`).
+- Laços de repetição (`while` e `for`).
 - Listas e listas aninhadas.
-- Manipulação de arquivos: leitura e escrita.
-- Tratamento de exceções: "try" e "except".
-- Manipulação de strings: ".upper()" e ".strip()".
+- Manipulação de arquivos.
+- Tratamento de exceções (`try` e `except`).
+- Manipulação de strings (`upper()` e `strip()`).
 - Formatação de strings com f-strings.
-- Conversão de tipos: "int()" e "float()".
+- Conversão de tipos (`int()` e `float()`).
 - Operações matemáticas e validação de dados.
 
-🚀 Como executar o projeto
+## 🚀 Como executar o projeto
 
 É necessário ter o Python 3 instalado.
 
 1. Clone este repositório:
-   
-   git clone https://github.com/0xrafaelsec/Gestor-de-gastos-python.git
+
+   `git clone https://github.com/0xrafaelsec/gestor-de-gastos-python.git`
 
 2. Entre na pasta do projeto.
-
 3. Execute o arquivo principal:
-   
-   python gestor-de-gastos.py
 
-Também é possível executar o projeto utilizando editores como VS Code e PyCharm, ou pelo celular com aplicativos como Pydroid 3.
+   `python gestor-de-gastos.py`
 
-📈 Evolução do projeto
+Também é possível executar o projeto em editores como VS Code e PyCharm ou pelo celular utilizando aplicativos como o Pydroid 3.
 
-O projeto começou como um exercício de programação e foi ganhando novas funcionalidades conforme meus conhecimentos foram evoluindo.
+## 📈 Evolução do projeto
 
-Algumas melhorias já realizadas:
+O projeto começou como um exercício de programação e foi crescendo conforme fui aprendendo novos conceitos e encontrando maneiras de melhorar o funcionamento do programa.
 
-- Implementação do armazenamento de despesas em arquivo.
-- Criação de validações para evitar entradas incorretas.
-- Implementação dos cálculos de quantidade, subtotal e total.
-- Formatação dos valores monetários no padrão brasileiro, utilizando vírgula como separador decimal.
-- Melhorias na apresentação das informações do extrato.
+Algumas melhorias que já implementei:
 
-Próximas melhorias
+- Armazenamento dos registros em arquivo.
+- Validação de descrições, preços e quantidades.
+- Aceitação de valores utilizando vírgula ou ponto como separador decimal.
+- Cadastro e atualização de quantidades de produtos repetidos.
+- Remoção parcial ou completa de produtos.
+- Cálculo de subtotais e total geral.
+- Formatação dos valores monetários no padrão brasileiro.
+- Cancelamento de cadastro sem registrar o produto.
 
-- Organizar o extrato em um formato semelhante a um cupom fiscal.
-- Exibir a quantidade total de itens registrados.
-- Melhorar a apresentação dos produtos e dos valores.
-- Corrigir e aprimorar algumas funcionalidades existentes.
+### Próximas melhorias
+
 - Organizar o código utilizando funções.
-- Desenvolver novos recursos para o controle de despesas.
+- Melhorar a apresentação do extrato.
+- Exibir a quantidade total de itens registrados.
+- Criar novas opções de consulta e acompanhamento das despesas.
 
-🤖 Uso de inteligência artificial
+## 🤖 Uso de inteligência artificial
 
-Durante o desenvolvimento, utilizo a inteligência artificial como ferramenta de apoio aos estudos.
+Durante o desenvolvimento, utilizo inteligência artificial como apoio aos estudos.
 
-Ela me auxilia a compreender conceitos, identificar possíveis problemas e encontrar caminhos para melhorar o projeto.
+Ela me ajuda a entender conceitos, analisar erros e pensar em maneiras de melhorar o projeto. Procuro desenvolver e testar cada alteração, buscando compreender a lógica por trás do código em vez de simplesmente copiar soluções prontas.
 
-As alterações são realizadas gradualmente, buscando entender a lógica por trás de cada implementação, em vez de simplesmente copiar soluções prontas.
+## 🎯 Objetivo
 
-🎯 Objetivo
+Meu principal objetivo com esse projeto é aprender Python na prática, desenvolver minha lógica de programação e ganhar experiência construindo algo funcional desde o início.
 
-Mais do que criar um sistema de controle de gastos, meu objetivo com este projeto é desenvolver minhas habilidades em Python, fortalecer minha lógica de programação e construir algo funcional a partir do conhecimento adquirido nos estudos.
+O projeto ainda está em desenvolvimento e pretendo continuar adicionando melhorias conforme avanço nos estudos.
 
-Este projeto continua em desenvolvimento e novas melhorias serão adicionadas ao longo do aprendizado.
+Obrigado por visitar meu repositório!
 
-Obrigado por visitar meu repositório! 🚀
+---
+
+Desenvolvido por **Rafael** durante meus estudos de Python e Análise e Desenvolvimento de Sistemas.
